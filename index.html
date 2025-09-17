@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Village School</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        font-family: "Poppins", sans-serif;
+        color: #333;
+        line-height: 1.6;
+      }
+      .navbar {
+        background-color: #0a3d62;
+      }
+      .navbar-brand,
+      .nav-link {
+        font-weight: 600;
+      }
+      .navbar .nav-link:hover {
+        color: #f9ca24 !important;
+      }
+      header.hero {
+        background: linear-gradient(
+            rgba(10, 61, 98, 0.8),
+            rgba(10, 61, 98, 0.8)
+          ),
+          url("https://picsum.photos/1200/600?school") no-repeat center
+            center/cover;
+        color: white;
+        text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.6);
+      }
+      header.hero h1 {
+        font-weight: 700;
+        font-size: 3rem;
+      }
+      .btn-warning {
+        background-color: #f9ca24;
+        border: none;
+        font-weight: 600;
+      }
+      .btn-warning:hover {
+        background-color: #f6b93b;
+      }
+      .section-title {
+        font-weight: 700;
+        color: #0a3d62;
+        margin-bottom: 40px;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+      }
+      .card {
+        border: none;
+        border-radius: 10px;
+        transition: transform 0.3s;
+      }
+      .card:hover {
+        transform: translateY(-5px);
+      }
+      .gallery img {
+        border-radius: 10px;
+        margin-bottom: 20px;
+        transition: transform 0.3s, box-shadow 0.3s;
+      }
+      .gallery img:hover {
+        transform: scale(1.05);
+        box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);
+      }
+      footer {
+        background-color: #0a3d62;
+        color: #eee;
+        font-size: 0.9rem;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#">🏫 Village School</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#admissions">Admissions</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#academics">Academics</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#faculty">Faculty</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#achievements">Achievements</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#results">Results</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#gallery">Gallery</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+    <header class="hero text-center py-5">
+      <div class="container py-5">
+        <h1>Welcome to Village School</h1>
+        <p class="lead">Inspiring Young Minds, Building Bright Futures</p>
+        <a href="#admissions" class="btn btn-warning btn-lg mt-3">Apply Now</a>
+      </div>
+    </header>
+
+    <!-- About -->
+    <section id="about" class="container my-5">
+      <h2 class="text-center section-title">About Us</h2>
+      <p class="text-center">
+        Village School is committed to delivering excellent education rooted in
+        values, discipline, and innovation. We aim to empower students with
+        knowledge, confidence, and a sense of responsibility towards society and
+        the future.
+      </p>
+    </section>
+
+    <!-- Admissions -->
+    <section id="admissions" class="bg-light py-5">
+      <div class="container">
+        <h2 class="text-center section-title">Admissions</h2>
+        <p class="text-center mb-4">
+          We welcome new students every year with open hearts and a commitment
+          to their growth.
+        </p>
+        <div class="row text-center">
+          <div class="col-md-4">
+            <div class="card p-4 shadow-sm">
+              <h5>Primary (1-5)</h5>
+              <p>
+                Strong foundation in basic literacy, numeracy, and creativity.
+              </p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card p-4 shadow-sm">
+              <h5>Middle (6-8)</h5>
+              <p>
+                Expanding horizons in science, mathematics, and problem-solving.
+              </p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card p-4 shadow-sm">
+              <h5>High School (9-10)</h5>
+              <p>
+                Advanced learning to prepare for board exams and higher
+                education.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Academics -->
+    <section id="academics" class="container my-5">
+      <h2 class="text-center section-title">Academics</h2>
+      <div class="row text-center">
+        <div class="col-md-4">
+          <div class="card shadow-sm p-4">
+            <h4>Mathematics</h4>
+            <p>
+              Developing logical and analytical skills with real-world
+              applications.
+            </p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card shadow-sm p-4">
+            <h4>Science</h4>
+            <p>
+              Encouraging curiosity through experiments and innovative learning.
+            </p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card shadow-sm p-4">
+            <h4>Languages</h4>
+            <p>
+              Mastering English, Urdu, and local languages for effective
+              communication.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Faculty -->
+    <section id="faculty" class="bg-light py-5">
+      <div class="container">
+        <h2 class="text-center section-title">Our Faculty</h2>
+        <div class="row text-center">
+          <div class="col-md-4">
+            <img
+              src="https://via.placeholder.com/150"
+              class="rounded-circle mb-3"
+              alt="Teacher"
+            />
+            <h5>Mr. Ali Khan</h5>
+            <p>Mathematics Teacher</p>
+          </div>
+          <div class="col-md-4">
+            <img
+              src="https://via.placeholder.com/150"
+              class="rounded-circle mb-3"
+              alt="Teacher"
+            />
+            <h5>Ms. Ayesha</h5>
+            <p>Science Teacher</p>
+          </div>
+          <div class="col-md-4">
+            <img
+              src="https://via.placeholder.com/150"
+              class="rounded-circle mb-3"
+              alt="Teacher"
+            />
+            <h5>Mr. Ahmed</h5>
+            <p>English Teacher</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Achievements -->
+    <section id="achievements" class="container my-5">
+      <h2 class="text-center section-title">Achievements</h2>
+      <ul class="list-group list-group-flush shadow-sm">
+        <li class="list-group-item">🏆 Winner of District Science Fair 2024</li>
+        <li class="list-group-item">
+          🥇 Champions of Inter-School Sports 2023
+        </li>
+        <li class="list-group-item">🎖️ 95% Success Rate in Board Exams</li>
+      </ul>
+    </section>
+
+    <!-- Results -->
+    <section id="results" class="bg-light py-5">
+      <div class="container">
+        <h2 class="text-center section-title">Student Results</h2>
+        <ul
+          class="nav nav-tabs justify-content-center"
+          id="resultsTab"
+          role="tablist"
+        >
+          <li class="nav-item">
+            <button
+              class="nav-link active"
+              id="class5-tab"
+              data-bs-toggle="tab"
+              data-bs-target="#class5"
+              type="button"
+            >
+              Class 5
+            </button>
+          </li>
+          <li class="nav-item">
+            <button
+              class="nav-link"
+              id="class8-tab"
+              data-bs-toggle="tab"
+              data-bs-target="#class8"
+              type="button"
+            >
+              Class 8
+            </button>
+          </li>
+          <li class="nav-item">
+            <button
+              class="nav-link"
+              id="class10-tab"
+              data-bs-toggle="tab"
+              data-bs-target="#class10"
+              type="button"
+            >
+              Class 10
+            </button>
+          </li>
+        </ul>
+        <div class="tab-content mt-4">
+          <!-- Class 5 -->
+          <div class="tab-pane fade show active" id="class5" role="tabpanel">
+            <div class="table-responsive">
+              <table class="table table-striped table-bordered">
+                <thead class="table-dark">
+                  <tr>
+                    <th>Roll No</th>
+                    <th>Name</th>
+                    <th>Marks</th>
+                    <th>Grade</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>101</td>
+                    <td>Ali</td>
+                    <td>450/500</td>
+                    <td>A+</td>
+                  </tr>
+                  <tr>
+                    <td>102</td>
+                    <td>Ayesha</td>
+                    <td>420/500</td>
+                    <td>A</td>
+                  </tr>
+                  <tr>
+                    <td>103</td>
+                    <td>Ahmed</td>
+                    <td>390/500</td>
+                    <td>B+</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+          <!-- Class 8 -->
+          <div class="tab-pane fade" id="class8" role="tabpanel">
+            <div class="table-responsive">
+              <table class="table table-striped table-bordered">
+                <thead class="table-dark">
+                  <tr>
+                    <th>Roll No</th>
+                    <th>Name</th>
+                    <th>Marks</th>
+                    <th>Grade</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>201</td>
+                    <td>Hassan</td>
+                    <td>820/1000</td>
+                    <td>A+</td>
+                  </tr>
+                  <tr>
+                    <td>202</td>
+                    <td>Sana</td>
+                    <td>750/1000</td>
+                    <td>A</td>
+                  </tr>
+                  <tr>
+                    <td>203</td>
+                    <td>Zain</td>
+                    <td>680/1000</td>
+                    <td>B</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+          <!-- Class 10 -->
+          <div class="tab-pane fade" id="class10" role="tabpanel">
+            <div class="table-responsive">
+              <table class="table table-striped table-bordered">
+                <thead class="table-dark">
+                  <tr>
+                    <th>Roll No</th>
+                    <th>Name</th>
+                    <th>Marks</th>
+                    <th>Grade</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>301</td>
+                    <td>Fatima</td>
+                    <td>950/1100</td>
+                    <td>A+</td>
+                  </tr>
+                  <tr>
+                    <td>302</td>
+                    <td>Bilal</td>
+                    <td>880/1100</td>
+                    <td>A</td>
+                  </tr>
+                  <tr>
+                    <td>303</td>
+                    <td>Saad</td>
+                    <td>770/1100</td>
+                    <td>B+</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery" class="container my-5">
+      <h2 class="text-center section-title">Gallery</h2>
+      <div class="row gallery">
+        <div class="col-md-4">
+          <img
+            src="https://picsum.photos/400/300?random=1"
+            class="img-fluid"
+            alt="School Photo"
+          />
+        </div>
+        <div class="col-md-4">
+          <img
+            src="https://picsum.photos/400/300?random=2"
+            class="img-fluid"
+            alt="School Photo"
+          />
+        </div>
+        <div class="col-md-4">
+          <img
+            src="https://picsum.photos/400/300?random=3"
+            class="img-fluid"
+            alt="School Photo"
+          />
+        </div>
+        <div class="col-md-4">
+          <img
+            src="https://picsum.photos/400/300?random=4"
+            class="img-fluid"
+            alt="School Photo"
+          />
+        </div>
+        <div class="col-md-4">
+          <img
+            src="https://picsum.photos/400/300?random=5"
+            class="img-fluid"
+            alt="School Photo"
+          />
+        </div>
+        <div class="col-md-4">
+          <img
+            src="https://picsum.photos/400/300?random=6"
+            class="img-fluid"
+            alt="School Photo"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="container my-5">
+      <h2 class="text-center section-title">Contact Us</h2>
+      <p class="text-center">
+        We are here to answer your questions and welcome your feedback.
+      </p>
+      <div class="text-center">
+        <p><strong>Address:</strong> Main Road, Village School</p>
+        <p><strong>Phone:</strong> +92 300 1234567</p>
+        <p><strong>Email:</strong> school@example.com</p>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="text-center py-3">
+      <p>&copy; 2025 Village School | Designed with ❤️ for our community</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
